@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kavin Kumar G - Professional Video Editor | Premium Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">KAVIN KUMAR G</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#showreel" class="nav-link">Showreel</a></li>
+                <li><a href="#projects" class="nav-link">Portfolio</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-background">
+            <div class="floating-element float-1"></div>
+            <div class="floating-element float-2"></div>
+            <div class="floating-element float-3"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-title-wrapper">
+                <h1 class="hero-name">KAVIN KUMAR G</h1>
+                <div class="title-underline"></div>
+            </div>
+            
+            <p class="hero-subtitle">Professional Video Editor | Motion Graphics Designer | AI Content Creator</p>
+            
+            <div class="role-tags">
+                <span class="role-tag">Film Editor</span>
+                <span class="role-tag">AI Content Creator</span>
+                <span class="role-tag">Motion Graphics</span>
+            </div>
+
+            <div class="hero-cta">
+                <button class="cta-btn primary-btn" onclick="document.querySelector('#projects').scrollIntoView({behavior: 'smooth'})">
+                    <span>View Portfolio</span>
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+                <button class="cta-btn secondary-btn" onclick="document.querySelector('#contact').scrollIntoView({behavior: 'smooth'})">
+                    <span>Contact Me</span>
+                    <i class="fas fa-envelope"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <div class="title-accent"></div>
+            </div>
+
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-description">
+                        Transforming ideas into cinematic visual experiences through professional video editing, motion graphics, color grading, and cutting-edge AI-powered content creation. With over 5 years of combined experience in freelance and studio environments, I specialize in cinematic storytelling, trailer cuts, social media content, and visual enhancement using both traditional and AI-assisted production workflows.
+                    </p>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="stat-number">5+</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-microphone"></i>
+                        </div>
+                        <div class="stat-number">50+</div>
+                        <div class="stat-label">Industry Interviews</div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-film"></i>
+                        </div>
+                        <div class="stat-number">100+</div>
+                        <div class="stat-label">Projects Completed</div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <div class="stat-label">Studio & Freelance</div>
+                        <div class="stat-text">Combined Experience</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Technical & Creative Skills</h2>
+                <div class="title-accent"></div>
+            </div>
+
+            <div class="skills-content">
+                <div class="skills-grid">
+                    <!-- Core Editing Skills -->
+                    <div class="skill-card glassmorph" data-video="videos/film-editing-demo.mp4">
+                        <div class="skill-preview">
+                            <div class="video-placeholder">
+                                <i class="fas fa-film"></i>
+                            </div>
+                            <div class="play-overlay">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <div class="skill-icon">
+                            <i class="fas fa-film"></i>
+                        </div>
+                        <h3>🎬 Film Editing</h3>
+                        <p>Professional cinematic film editing with advanced storytelling, seamless transitions, emotional pacing, and industry-standard post-production workflows.</p>
+                        <div class="project-count">15+ Short Films</div>
+                    </div>
+
+                    <div class="skill-card glassmorph" data-video="videos/video-editing-demo.mp4">
+                        <div class="skill-preview">
+                            <div class="video-placeholder">
+                                <i class="fas fa-video"></i>
+                            </div>
+                            <div class="play-overlay">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <div class="skill-icon">
+                            <i class="fas fa-video"></i>
+                        </div>
+                        <h3>🎥 Video Editing</h3>
+                        <p>High-quality video editing for YouTube, social media, commercials, corporate content, and digital marketing campaigns across all platforms.</p>
+                        <div class="project-count">50+ YouTube Videos</div>
+                    </div>
+
+                    <div class="skill-card glassmorph" data-video="videos/trailer-editing-demo.mp4">
+                        <div class="skill-preview">
+                            <div class="video-placeholder">
+                                <i class="fas fa-clapperboard"></i>
+                            </div>
+                            <div class="play-overlay">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <div class="skill-icon">
+                            <i class="fas fa-clapperboard"></i>
+                        </div>
+                        <h3>🎞️ Trailer Editing</h3>
+                        <p>Engaging trailer production with cinematic cuts, dramatic pacing, sound design, visual effects, and audience-focused storytelling techniques.</p>
+                        <div class="project-count">20+ Trailers</div>
+                    </div>
+
+                    <div class="skill-card glassmorph" data-video="videos/3d-animation-demo.mp4">
+                        <div class="skill-preview">
+                            <div class="video-placeholder">
+                                <i class="fas fa-cube"></i>
+                            </div>
+                            <div class="play-overlay">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <div class="skill-icon">
+                            <i class="fas fa-cube"></i>
+                        </div>
+                        <h3>🎨 2D & 3D Editing</h3>
+                        <p>Advanced motion graphics, 3D integration, camera tracking, dynamic compositions, and seamless visual effects integration in video projects.</p>
+                        <div class="project-count">30+ 3D Projects</div>
+                    </div>
+
+                    <!-- Software Skills -->
+                    <div class="skill-card glassmorph" data-video="videos/premiere-pro-demo.mp4">
+                        <div class="skill-preview">
+                            <div class="video-placeholder">
+                                <i class="fab fa-adobe"></i>
+                            </div>
+                            <div class="play-overlay">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <div class="skill-icon">
+                            <i class="fab fa-adobe"></i>
+                        </div>
+                        <h3>🖥️ Adobe Premiere Pro</h3>
+                        <p>Expert-level editing, timeline management, multicam workflows, audio synchronization, color correction, and professional content delivery.</p>
+                        <div class="project-count">100+ Projects</div>
+                    </div>
+
+                    <div class="skill-card glassmorph" data-video="videos/davinci-resolve-demo.mp4">
+                        <div class="skill-preview">
+                            <div class="video-placeholder">
+                                <i class="fas fa-palette"></i>
+                            </div>
+                            <div class="play-overlay">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <div class="skill-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3>🎨 DaVinci Resolve</h3>
+                        <p>Advanced color grading, cinematic color science, HDR workflows, LUT creation, visual consistency, and professional finishing techniques.</p>
+                        <div class="project-count">40+ Graded Videos</div>
+                    </div>
+
+                    <div class="skill-card glassmorph" data-video="videos/after-effects-demo.mp4">
+                        <div class="skill-preview">
+                            <div class="video-placeholder">
+                                <i class="fab fa-adobe"></i>
+                            </div>
+                            <div class="play-overlay">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <div class="skill-icon">
+                            <i class="fab fa-adobe"></i>
+                        </div>
+                        <h3>✨ Adobe After Effects</h3>
+                        <p>Motion graphics, visual effects, animated titles, logo reveals, kinetic typography, compositing, and advanced visual storytelling.</p>
+                        <div class="project-count">25+ Motion Graphics</div>
+                    </div>
+
+                    <div class="skill-card glassmorph" data-video="videos/color-grading-demo.mp4">
+                        <div class="skill-preview">
+                            <div class="video-placeholder">
+                                <i class="fas fa-rainbow"></i>
+                            </div>
+                            <div class="play-overlay">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <div class="skill-icon">
+                            <i class="fas fa-rainbow"></i>
+                        </div>
+                        <h3>🌈 Color Grading</h3>
+                        <p>Professional color correction and cinematic grading for films, commercials, music videos, and digital content to create impactful visuals.</p>
+                        <div class="project-count">50+ Graded Projects</div>
+                    </div>
+
+                    <!-- AI Skills -->
+                    <div class="skill-card glassmorph highlight-card" data-video="videos/ai-content-demo.mp4">
+                        <div class="skill-preview">
+                            <div class="video-placeholder">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <div class="play-overlay">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <div class="skill-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3>🧠 AI Content Creation</h3>
+                        <p>Creating innovative AI-generated content using advanced generative technologies for marketing, entertainment, and digital experiences.</p>
+                        <div class="project-count">15+ AI Videos</div>
+                    </div>
+
+                    <div class="skill-card glassmorph highlight-card" data-video="videos/ai-motion-graphics-demo.mp4">
+                        <div class="skill-preview">
+                            <div class="video-placeholder">
+                                <i class="fas fa-wand-magic-sparkles"></i>
+                            </div>
+                            <div class="play-overlay">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <div class="skill-icon">
+                            <i class="fas fa-wand-magic-sparkles"></i>
+                        </div>
+                        <h3>🎯 AI Motion Graphics</h3>
+                        <p>Combining artificial intelligence with motion design to create dynamic animations, visual effects, and engaging digital experiences.</p>
+                        <div class="project-count">10+ AI Graphics</div>
+                    </div>
+
+                    <div class="skill-card glassmorph highlight-card" data-video="videos/generative-ai-demo.mp4">
+                        <div class="skill-preview">
+                            <div class="video-placeholder">
+                                <i class="fas fa-rocket"></i>
+                            </div>
+                            <div class="play-overlay">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <div class="skill-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h3>🚀 Generative AI Tools</h3>
+                        <p>Experience with modern AI platforms for image generation, video creation, voice synthesis, content enhancement, and creative automation.</p>
+                        <div class="project-count">20+ AI-Enhanced Videos</div>
+                    </div>
+
+                    <div class="skill-card glassmorph highlight-card" data-video="videos/ai-audio-demo.mp4">
+                        <div class="skill-preview">
+                            <div class="video-placeholder">
+                                <i class="fas fa-microphone"></i>
+                            </div>
+                            <div class="play-overlay">
+                                <i class="fas fa-play"></i>
+                            </div>
+                        </div>
+                        <div class="skill-icon">
+                            <i class="fas fa-microphone"></i>
+                        </div>
+                        <h3>🎤 AI Voice & Audio</h3>
+                        <p>AI-powered voice generation, noise reduction, speech enhancement, audio restoration, and intelligent sound processing.</p>
+                        <div class="project-count">30+ Enhanced Audios</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Showreel Section -->
+    <section id="showreel" class="showreel">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Cinematic Showreel</h2>
+                <p class="section-subtitle">Watch My Best Work</p>
+                <div class="title-accent"></div>
+            </div>
+
+            <div class="showreel-main">
+                <div class="showreel-video-container">
+                    <div class="video-frame">
+                        <div class="video-placeholder-large">
+                            <i class="fas fa-play-circle"></i>
+                            <p>30-60 Second Showreel</p>
+                        </div>
+                        <div class="play-button-large">
+                            <i class="fas fa-play"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="showreel-info">
+                    <h3>My Best Work in 60 Seconds</h3>
+                    <p>A curated collection of my finest cinematic edits, visual effects, color grading, and creative storytelling showcasing expertise across all genres and mediums.</p>
+                    <div class="showreel-stats">
+                        <div class="stat">
+                            <span class="stat-label">Projects Showcased</span>
+                            <span class="stat-value">15+</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Years Experience</span>
+                            <span class="stat-value">5+</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Countries Reached</span>
+                            <span class="stat-value">10+</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="portfolio-categories">
+                <h3 class="categories-title">Portfolio Categories</h3>
+                <div class="categories-grid">
+                    <div class="category-item">
+                        <div class="category-icon">
+                            <i class="fas fa-film"></i>
+                        </div>
+                        <h4>Short Films</h4>
+                        <p>Award-winning short film editing with cinematic storytelling</p>
+                        <span class="count-badge">8 Projects</span>
+                    </div>
+                    <div class="category-item">
+                        <div class="category-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h4>Commercial Ads</h4>
+                        <p>High-impact advertising campaigns for brands and products</p>
+                        <span class="count-badge">12 Projects</span>
+                    </div>
+                    <div class="category-item">
+                        <div class="category-icon">
+                            <i class="fas fa-video"></i>
+                        </div>
+                        <h4>YouTube Videos</h4>
+                        <p>Optimized content editing for platforms and audiences</p>
+                        <span class="count-badge">50+ Projects</span>
+                    </div>
+                    <div class="category-item">
+                        <div class="category-icon">
+                            <i class="fas fa-square"></i>
+                        </div>
+                        <h4>Reels & Shorts</h4>
+                        <p>Fast-paced social media content for maximum engagement</p>
+                        <span class="count-badge">100+ Pieces</span>
+                    </div>
+                    <div class="category-item">
+                        <div class="category-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h4>Color Grading Works</h4>
+                        <p>Professional color correction and cinematic grading</p>
+                        <span class="count-badge">40+ Videos</span>
+                    </div>
+                    <div class="category-item">
+                        <div class="category-icon">
+                            <i class="fas fa-cube"></i>
+                        </div>
+                        <h4>Motion Graphics</h4>
+                        <p>Dynamic animations and visual effects composition</p>
+                        <span class="count-badge">25+ Projects</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="title-accent"></div>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-img">
+                        <div class="project-placeholder">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-info">
+                        <h3>AI Video Advertisement</h3>
+                        <p class="project-role">AI-Generated Commercial</p>
+                        <p class="project-desc">Fully AI-generated commercial using advanced video generation, voice synthesis, motion graphics, and professional cinematic editing.</p>
+                        <div class="project-tags">
+                            <span class="tag">AI Video</span>
+                            <span class="tag">Commercial</span>
+                            <span class="tag">Motion Graphics</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-img">
+                        <div class="project-placeholder">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-info">
+                        <h3>AI Product Showcase</h3>
+                        <p class="project-role">AI-Enhanced Promotion</p>
+                        <p class="project-desc">Product promotion videos using AI-enhanced visuals, dynamic animations, smart transitions, and professional post-production workflows.</p>
+                        <div class="project-tags">
+                            <span class="tag">AI Enhancement</span>
+                            <span class="tag">Product Video</span>
+                            <span class="tag">3D Animation</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-img">
+                        <div class="project-placeholder">
+                            <i class="fas fa-film"></i>
+                        </div>
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-info">
+                        <h3>AI Cinematic Trailer</h3>
+                        <p class="project-role">AI-Generated Trailer</p>
+                        <p class="project-desc">Professional trailer utilizing AI-generated footage, advanced editing techniques, dramatic sound design, and visual effects composition.</p>
+                        <div class="project-tags">
+                            <span class="tag">AI Footage</span>
+                            <span class="tag">Trailer</span>
+                            <span class="tag">Sound Design</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-img">
+                        <div class="project-placeholder">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-info">
+                        <h3>AI Social Media Reels</h3>
+                        <p class="project-role">AI-Assisted Production</p>
+                        <p class="project-desc">Engaging short-form content optimized for Instagram Reels, YouTube Shorts, and TikTok using AI-assisted production and smart pacing.</p>
+                        <div class="project-tags">
+                            <span class="tag">AI-Assisted</span>
+                            <span class="tag">Social Media</span>
+                            <span class="tag">Shorts</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-img">
+                        <div class="project-placeholder">
+                            <i class="fas fa-microphone"></i>
+                        </div>
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Before/After Edit Showcase</h3>
+                        <p class="project-role">Professional Transformation</p>
+                        <p class="project-desc">Stunning before and after comparisons showcasing raw footage transformations into polished, cinematic final products with editing mastery.</p>
+                        <div class="project-tags">
+                            <span class="tag">Editing</span>
+                            <span class="tag">Color Grading</span>
+                            <span class="tag">Comparison</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-img">
+                        <div class="project-placeholder">
+                            <i class="fas fa-camera"></i>
+                        </div>
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-info">
+                        <h3>100+ Professional Projects</h3>
+                        <p class="project-role">Diverse Portfolio</p>
+                        <p class="project-desc">Comprehensive collection including film edits, commercials, corporate videos, documentaries, social content, and AI-enhanced projects.</p>
+                        <div class="project-tags">
+                            <span class="tag">Multi-Genre</span>
+                            <span class="tag">Professional</span>
+                            <span class="tag">AI-Enhanced</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Timeline -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Experience Timeline</h2>
+                <div class="title-accent"></div>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <div class="marker-circle"></div>
+                    </div>
+                    <div class="timeline-content glassmorph">
+                        <div class="timeline-date">2022 - Present</div>
+                        <h3 class="timeline-title">PURE CINEMA</h3>
+                        <p class="timeline-role">Video Editor - Tamil Studio</p>
+                        <p class="timeline-description">Led post-production for multiple film and commercial projects, managing timelines and delivering premium quality content on schedule.</p>
+                        <div class="timeline-period">2 Years</div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <div class="marker-circle"></div>
+                    </div>
+                    <div class="timeline-content glassmorph">
+                        <div class="timeline-date">2021 - Present</div>
+                        <h3 class="timeline-title">Freelance Video Editor</h3>
+                        <p class="timeline-role">Independent Video Production</p>
+                        <p class="timeline-description">Collaborated with diverse clients on varied projects including short films, commercials, YouTube content, and documentary series.</p>
+                        <div class="timeline-period">3+ Years Experience</div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker">
+                        <div class="marker-circle"></div>
+                    </div>
+                    <div class="timeline-content glassmorph">
+                        <div class="timeline-date">2019 - 2024</div>
+                        <h3 class="timeline-title">Multiple Studio Projects</h3>
+                        <p class="timeline-role">Video Post-Production Specialist</p>
+                        <p class="timeline-description">Gained expertise in professional studio workflows, color grading standards, and high-volume project delivery with premium quality assurance.</p>
+                        <div class="timeline-period">Studio & Freelance Combined</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-header">
+                    <h2 class="contact-title">Got a Story to Tell?</h2>
+                    <p class="contact-subtitle">Let's Create Something Cinematic Together</p>
+                    <div class="title-accent"></div>
+                </div>
+
+                <div class="contact-content">
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="method-info">
+                                <h3>Phone</h3>
+                                <a href="tel:+916384165245">+91 6384165245</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="method-info">
+                                <h3>Email</h3>
+                                <a href="mailto:kavingebk01@gmail.com">kavingebk01@gmail.com</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Tell me about your project..." rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="cta-btn primary-btn">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2024 Kavin Kumar G. All rights reserved.</p>
+                <p>Premium Cinematic Portfolio | Video Editing & Film Production</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
